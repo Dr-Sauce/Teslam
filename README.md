@@ -1,5 +1,5 @@
 # Teslam
-Tesla Inventory Tracker on Your iPhone.
+Tesla Inventory Tracker on Your iPhone. (Requires iOS 27+)
 
 <img width="150" alt="ScreenRecording_12-07-2026 21-18-44_1_still" src="https://github.com/user-attachments/assets/ad2ddb56-aaca-4e2e-8eec-56a05fc9647b" />
 <img width="150" alt="ScreenRecording_12-07-2026 21-18-44_1_still (1)" src="https://github.com/user-attachments/assets/27293ab5-4296-41f4-971d-50d048872b47" />
